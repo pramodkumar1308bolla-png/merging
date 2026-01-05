@@ -1,3 +1,7 @@
 Hello
 Hii
 Hello
+<<<<<<< HEAD
+=======
+
+>>>>>>> feature-2
